@@ -1,0 +1,33 @@
+# Incubator — company + agent config (Cursor-native)
+
+company:
+  name: Incubator
+  mission: >-
+    Build and ship niche vertical SaaS products for non-technical audiences.
+    Validate with Meta ads. Double down on winners. Reach $10k MRR by building
+    1–3 products that find product-market fit through paid data, not intuition.
+  vision: >-
+    A one-person product lab that ships faster than a team of ten because every
+    role — research, copy, QA, growth — is handled by specialized AI agents with
+    clear mandates and tight feedback loops.
+  project:
+    name: Parcel
+    goal: >-
+      Validate that real estate agents will pay $49/month for a branded profile
+      page with live listings and booking. Reach 20 paying customers within 60
+      days using Meta ads at a CPA under $25.
+    success_metrics: >-
+      $49/mo per user. CPA under $25 at scale. 30-day churn under 10%.
+      First $100 MRR by day 30. Positive ROAS by day 45.
+
+workspace:
+  root: workspace
+
+# Wave 1: Atlas (CEO) + Bolt (Engineer). Optional skill hints for Cursor.
+agents:
+  atlas:
+    skills: []
+  bolt:
+    skills:
+      - vercel-react-best-practices
+      - supabase
